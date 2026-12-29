@@ -1,0 +1,7 @@
+jupyter
+pyspark
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
